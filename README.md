@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" width="512" height="512" alt="Femida logo">
+  <img src="images/femida.png" width="512" height="512" alt="Femida logo">
 </p>
 
 <h1 align="center">Femida</h1>
