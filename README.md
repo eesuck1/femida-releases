@@ -1,9 +1,9 @@
 # Femida
 
-Готові збірки Femida, трекера задач для Windows. Коду тут немає.
+Ready-to-run builds of Femida, a task tracker for Windows. The source code is not here.
 
-[Завантажити останню версію](https://github.com/eesuck1/femida-releases/releases/latest/download/femida.exe)
+[Download the latest version](https://github.com/eesuck1/femida-releases/releases/latest/download/femida.exe)
 
-Програма складається з одного файлу, встановлювати її не треба. Увійти можна лише з робочим акаунтом компанії. Далі Femida сама повідомляє про нові версії й оновлюється, коли натиснути "Оновити".
+Femida is a single file and needs no installation. Only company accounts can sign in. It tells you when a new version is out and updates itself when you press the update button.
 
-У кожному випуску поруч із `femida.exe` лежить `version.json` з розміром, SHA-256 і підписом. Файл без правильного підпису програма не встановить.
+Every release has a `version.json` next to `femida.exe` with the size, the SHA-256 and a signature. Femida does not install a file without a valid signature.
