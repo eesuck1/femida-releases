@@ -14,6 +14,8 @@ Femida is a task tracker for Windows. We wrote it in C for our own team at ZeroK
 
 Tasks belong to tracks, for example development, bugs or marketing, and each track has its own numbering. You can look at them as a list or drag them between columns on a board. A task has a status, a priority, an assignee, a due date, a description and comments.
 
+Hold a card to select several tasks and change, move or delete them together. Ctrl+Z takes back the last action. Deleted tasks stay in the trash for 14 days.
+
 ![List of tasks grouped by status](images/list.png)
 
 Changes sync between computers while you work. If the connection drops, Femida keeps your edits and sends them when it's back.
