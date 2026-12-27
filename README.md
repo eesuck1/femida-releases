@@ -33,10 +33,10 @@ Measured with 10,000 tasks on a Ryzen 5 3600 and RTX 4060.
 |||
 |--------------------------------------|--------|
 | Start                                | 0.3 s  |
-| Board, one frame                     | 1.0 ms |
-| List, one frame                      | 0.8 ms |
+| Board, one frame                     | 0.6 ms |
+| List, one frame                      | 0.5 ms |
 | Graph of 500 linked tasks, one frame | 2.1 ms |
-| RAM                                  | 105 MB |
+| RAM                                  | 108 MB |
 | CPU when idle                        | 0%     |
 
 ## Claude Code
