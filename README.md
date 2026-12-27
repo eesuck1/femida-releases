@@ -8,7 +8,7 @@
   <a href="https://github.com/eesuck1/femida-releases/releases/latest/download/femida.exe"><b>Download for Windows</b></a>
 </p>
 
-Fast task tracker for teams. Written in C, one 6 MB exe, no installation.
+Fast task tracker for teams. Written in C, one 6 MB exe, no installation. _Application still in beta, so there can be bugs, also we have not created a sertificat yet so Windows Smart Screen will show up_.
 
 ![Femida in use](images/femida.gif)
 
@@ -35,12 +35,12 @@ Measured with 10,000 tasks on a Ryzen 5 3600 and RTX 4060.
 | Board, one frame                     | 1.0 ms |
 | List, one frame                      | 0.8 ms |
 | Graph of 500 linked tasks, one frame | 2.1 ms |
-| Memory                               | 105 MB |
+| RAM                                  | 105 MB |
 | CPU when idle                        | 0%     |
 
 ## Requirements
 
-64-bit Windows 10 or newer, any x64 processor, 150 MB of free memory, a video card with OpenGL 3.3.
+64-bit Windows 10 or newer, any x64 processor, 150 MB of RAM, a video card with OpenGL 3.3.
 
 Google sign-in works only for our company accounts for now. Windows may warn about an unknown publisher on the first start.
 
