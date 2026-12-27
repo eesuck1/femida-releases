@@ -44,4 +44,6 @@ Measured with 10,000 tasks on a Ryzen 5 3600 and RTX 4060.
 
 Google sign-in works only for our company accounts for now.
 
+Made with [raylib](https://github.com/raysan5/raylib), [curl](https://github.com/curl/curl), [nanosvg](https://github.com/memononen/nanosvg), [Inter](https://github.com/rsms/inter) and [Lucide](https://github.com/lucide-icons/lucide), the JSON reader follows [simdjson](https://github.com/simdjson/simdjson). Their licenses are in [LICENSES.txt](LICENSES.txt).
+
 Only builds are here, the source is private.
