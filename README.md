@@ -8,7 +8,7 @@
   <a href="https://github.com/eesuck1/femida-releases/releases/latest/download/femida.exe"><b>Download for Windows</b></a>
 </p>
 
-Fast task tracker for teams. Written in C, one 6 MB exe, no installation. _Application still in beta, so there can be bugs, also we have not created a sertificat yet so Windows Smart Screen will show up_.
+Fast task tracker for teams. Written in C, one 6 MB exe, no installation. _Application still in beta, so there can be bugs, also we have not created a certificate yet so Windows Smart Screen will show up_.
 
 ![Femida in use](images/femida.gif)
 
