@@ -12,6 +12,7 @@ Fast task tracker for teams. Written in C, one 6 MB exe, no installation.
 
 ![Femida in use](images/femida.gif)
 
+|||
 |--------------|--------------------------------------------------------------------------------|
 | Views        | board, list, graph of tasks that wait for each other                           |
 | Tasks        | status, priority, assignee, due date, categories, comments, history of changes |
@@ -28,6 +29,7 @@ Fast task tracker for teams. Written in C, one 6 MB exe, no installation.
 
 Measured with 10,000 tasks on a Ryzen 5 3600 and RTX 4060.
 
+|||
 |--------------------------------------|--------|
 | Start                                | 0.3 s  |
 | Board, one frame                     | 1.0 ms |
