@@ -24,6 +24,7 @@ Fast task tracker for teams. Written in C, one 6 MB exe, no installation. _Appli
 | Sync         | live between computers, works offline                                          |
 | Self-hosting | your computer can be the server, no account needed                             |
 | Languages    | English, Ukrainian                                                             |
+| AI agents    | MCP server for Claude Code, works with Femida open or closed                   |
 
 ## Speed
 
@@ -37,6 +38,12 @@ Measured with 10,000 tasks on a Ryzen 5 3600 and RTX 4060.
 | Graph of 500 linked tasks, one frame | 2.1 ms |
 | RAM                                  | 105 MB |
 | CPU when idle                        | 0%     |
+
+## Claude Code
+
+Open the menu under the name Femida, press Connect Claude and start a new Claude Code session. It can find, read, create, change, comment and link tasks in your name, but can't delete them. Changes to tasks can be undone with `Ctrl+Z` while Femida is open.
+
+For other MCP clients the command is `femida.exe --mcp`.
 
 ## Requirements
 
