@@ -42,6 +42,6 @@ Measured with 10,000 tasks on a Ryzen 5 3600 and RTX 4060.
 
 64-bit Windows 10 or newer, any x64 processor, 150 MB of RAM, a video card with OpenGL 3.3.
 
-Google sign-in works only for our company accounts for now. Windows may warn about an unknown publisher on the first start.
+Google sign-in works only for our company accounts for now. Windows SmartScreen may stop the first start, because the exe is not signed yet: press **More info**, then **Run anyway**.
 
 Only builds are here, the source is private.
