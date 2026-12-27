@@ -8,17 +8,38 @@
   <a href="https://github.com/eesuck1/femida-releases/releases/latest/download/femida.exe"><b>Download for Windows</b></a>
 </p>
 
-Task tracker for small teams. One exe, no installation.
+Fast task tracker for small teams. Written in C, one 6 MB exe, no installation.
 
 ![Femida in use](images/femida.gif)
 
-- board, list and a graph of tasks that wait for each other
-- teams, tracks, categories and templates
-- markdown, checklists, comments and mentions
-- undo and redo, deleted tasks stay in the trash for 14 days
-- works offline and syncs later
-- can run without an account, your computer is the server then
-- English and Ukrainian
+| | |
+|---|---|
+| Views | board, list, graph of tasks that wait for each other |
+| Tasks | status, priority, assignee, due date, categories, comments, history of changes |
+| Text | markdown, checklists, links, @mentions |
+| Teams | several teams, each with its own tracks and numbering |
+| Bulk edit | select many tasks, change, move or delete them at once |
+| Templates | new tasks filled in one click, duplicating |
+| Undo | undo and redo, trash for 14 days |
+| Sync | live between computers, works offline |
+| Self-hosting | your computer can be the server, no account needed |
+| Languages | English, Ukrainian |
+
+## Speed
+
+Measured with 10,000 tasks on a Ryzen 5 3600 and RTX 4060.
+
+| | |
+|---|---|
+| Start | 0.3 s |
+| Board, one frame | 1.0 ms |
+| List, one frame | 0.8 ms |
+| Memory | 105 MB |
+| CPU when idle | 0% |
+
+## Requirements
+
+64-bit Windows 10 or newer, any x64 processor, 150 MB of free memory, a video card with OpenGL 3.3.
 
 Google sign-in works only for our company accounts for now. Windows may warn about an unknown publisher on the first start.
 
